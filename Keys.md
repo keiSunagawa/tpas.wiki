@@ -5,8 +5,8 @@ tpasでは以下のsbt.SettingKeyを定義しています
 |key name|type|default value|descripiton|
 |--|--|--|--|
 |`tpasDefaultProject`|`String`|`"root"`|ファイル生成先のsub project名を文字列で指定します|
-|`tpasDefaultScope`|`mainScope\|testScope`|`"root"`|ファイル生成先のScopeをenum値で指定します|
-|`tpasDefaultCodeType`|`scalaCode\|scalaCode(version)\|javaCode`|`"root"`|ファイル生成CodeTypeをenum値で指定します, この値は出力ファイルの拡張子に影響します|
+|`tpasDefaultScope`|`mainScope`<br>`testScope`|`"root"`|ファイル生成先のScopeをenum値で指定します|
+|`tpasDefaultCodeType`|`scalaCode`<br>`scalaCode(version)`<br>`javaCode`|`"root"`|ファイル生成CodeTypeをenum値で指定します, この値は出力ファイルの拡張子に影響します|
 |`tpasTemplateDir`|`String`|`"./templates"`|ファイル生成に使うテンプレートの設置ディレクトリを指定します|
 
 * enum値は `import me.kerfume.tpas.dsl._` することで使用可能
