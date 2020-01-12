@@ -1,2 +1,2 @@
-- [Settings & Tasks](./keys)
+- [[Settings & Tasks|Keys]]
 - [DSL](./dsl)
